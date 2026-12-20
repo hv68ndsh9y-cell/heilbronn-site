@@ -1,5 +1,5 @@
 {
- "ref": "github.com/cnemri/heilbronn-alphaevolve",
- "credit": "Chouaieb Nemri (AlphaEvolve, Google Cloud), August 2026",
- "note": "independently re-verified in exact arithmetic by this site Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 1.882e-14); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
+  "ref": "github.com/cnemri/heilbronn-alphaevolve",
+  "note": "independently re-verified in exact arithmetic by this site Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 1.882e-14); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve. Refined by The Overnight Lab, December 2026. High-precision refinement of the existing layout using scaled linear programs with exact integer residuals with a verified relative gain of 1.83682235243271126E-31 over the archived coordinate score. The point order type is unchanged up to relabeling and reflection.",
+  "credit": "Chouaieb Nemri (AlphaEvolve, Google Cloud), August 2026"
 }

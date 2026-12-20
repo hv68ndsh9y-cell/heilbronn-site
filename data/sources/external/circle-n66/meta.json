@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero (20 decimals) and checked exactly inside the disk."
+  "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
+  "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero (20 decimals) and checked exactly inside the disk. Refined by The Overnight Lab, December 2026. High-precision refinement of the existing layout using scaled linear programs with exact integer residuals with a verified relative gain of 4.69298944034282593E-10 over the archived coordinate score. The point order type is unchanged up to relabeling and reflection.",
+  "credit": "Nathan Sudermann-Merx, December 2026"
 }

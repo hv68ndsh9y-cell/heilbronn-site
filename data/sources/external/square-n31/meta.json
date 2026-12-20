@@ -1,5 +1,5 @@
 {
- "ref": "heilbronn-site search/refine.py \u2014 square n=32 record minus one point, re-polished",
- "credit": "Tej Stead, September 2026",
- "note": "Marc-Emmanuel Coupvent des Graviers' n=32 configuration with one point deleted and re-polished; removing a point cannot lower the minimum area, and the n=32 value already exceeded the n=31 record."
+  "ref": "heilbronn-site search/refine.py — square n=32 record minus one point, re-polished",
+  "note": "Marc-Emmanuel Coupvent des Graviers' n=32 configuration with one point deleted and re-polished; removing a point cannot lower the minimum area, and the n=32 value already exceeded the n=31 record. Refined by The Overnight Lab, December 2026. High-precision refinement of the existing layout using scaled linear programs with exact integer residuals with a verified relative gain of 8.01945331746183746E-13 over the archived coordinate score. The point order type is unchanged up to relabeling and reflection.",
+  "credit": "Tej Stead, September 2026"
 }

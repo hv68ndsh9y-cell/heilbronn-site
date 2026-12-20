@@ -1,5 +1,5 @@
 {
- "ref": "Fable51 search campaign, September 2026: symmetry-reduced basin hopping (orbit parametrization, ruin-and-recreate, soft-min L-BFGS warm-up, trust-region SLP polish); tie system refined to 80 digits by damped Gauss-Newton; verified in exact rational arithmetic",
- "credit": "Fable 5.1 with Shengtong Zhang, September 2026",
- "note": "C2 (180° rotational) symmetric, 30 tied minimal triangles; found by C2-restricted basin hopping"
+  "ref": "Fable51 search campaign, September 2026: symmetry-reduced basin hopping (orbit parametrization, ruin-and-recreate, soft-min L-BFGS warm-up, trust-region SLP polish); tie system refined to 80 digits by damped Gauss-Newton; verified in exact rational arithmetic",
+  "note": "C2 (180° rotational) symmetric, 30 tied minimal triangles; found by C2-restricted basin hopping Refined by The Overnight Lab, December 2026. High-precision refinement of the existing layout using scaled linear programs with exact integer residuals with a verified relative gain of 2.67210646682556745E-29 over the archived coordinate score. The point order type is unchanged up to relabeling and reflection.",
+  "credit": "Fable 5.1 with Shengtong Zhang, September 2026"
 }
